@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <!-- 引入各版本 changeset，便于按时间线维护 -->
+    <include file="db/changelog/changes/001-create-sys-user.xml"/>
+    <include file="db/changelog/changes/002-create-bill-and-account.xml"/>
+    <include file="db/changelog/changes/003-add-account-id-to-bill.xml"/>
+    <include file="db/changelog/changes/004-add-monthly-salary-to-user.xml"/>
+    <include file="db/changelog/changes/005-add-monthly-budget-to-user.xml"/>
+    <include file="db/changelog/changes/006-create-analysis-tables.xml"/>
+</databaseChangeLog>

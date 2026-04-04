@@ -1,0 +1,98 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+
+spring:
+  application:
+    name: aiblog-backend
+
+  # Liquibase 数据库版本控制（changelog 仅执行一次，新增变更可追加 changeset）
+  liquibase:
+    change-log: classpath:db/changelog/db.changelog-master.xml
+
+  # MySQL
+  datasource:
+    url: jdbc:mysql://localhost:3306/aiblog?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      minimum-idle: 5
+      maximum-pool-size: 20
+      idle-timeout: 30000
+      connection-timeout: 20000
+      max-lifetime: 1800000
+
+  # Redis
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      password: 123456
+      database: 0
+      timeout: 5000ms
+      lettuce:
+        pool:
+          max-active: 8
+          max-idle: 8
+          min-idle: 0
+          max-wait: -1ms
+
+# JWT（登录 token）
+jwt:
+  secret: aiblog-jwt-secret-key-change-in-production-min-256bits
+  expiration-ms: 2592000000  # 30 天
+
+# 微信小程序配置
+wechat:
+  appid:   # 请替换为实际的小程序 AppID
+  secret:   # 请替换为实际的小程序 AppSecret
+
+# MyBatis-Plus（Mapper 扫描路径在 yml 中配置，无需 @MapperScan 注解）
+mybatis-plus:
+  mapper-scan-package: com.aiblog.mapper
+  mapper-locations: classpath*:/mapper/**/*.xml
+  type-aliases-package: com.aiblog.entity
+  global-config:
+    db-config:
+      id-type: auto
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      not-delete-value: 0
+  configuration:
+    map-underscore-to-camel-case: true
+    # 开启 SQL 日志打印
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+# 日志配置
+logging:
+  level:
+    root: INFO
+    # MyBatis Mapper 级别日志（详细 SQL 执行）
+    com.aiblog.mapper: DEBUG
+    # MyBatis 配置和参数日志
+    org.apache.ibatis: DEBUG
+    # Spring JDBC 事务日志
+    org.springframework.jdbc: DEBUG
+
+# 可选：开发环境配置
+---
+spring:
+  config:
+    activate:
+      on-profile: dev
+
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+---
+spring:
+  config:
+    activate:
+      on-profile: prod
+
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.nologging.NoLoggingImpl

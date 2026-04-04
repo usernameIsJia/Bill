@@ -1,0 +1,140 @@
+.container.data-v-babc4371 {
+  padding: 20rpx;
+  padding-bottom: 140rpx;
+  background-color: #F8FAFC;
+}
+.overview-card.data-v-babc4371 {
+  background: linear-gradient(135deg, #06B6D4 0%, #0891b2 100%);
+  border-radius: 16rpx;
+  padding: 40rpx 32rpx;
+  margin-bottom: 20rpx;
+  color: #FFFFFF;
+}
+.overview-card .overview-label.data-v-babc4371 {
+  display: block;
+  font-size: 28rpx;
+  opacity: 0.9;
+  margin-bottom: 12rpx;
+}
+.overview-card .overview-amount.data-v-babc4371 {
+  display: block;
+  font-size: 64rpx;
+  font-weight: 700;
+  margin-bottom: 24rpx;
+}
+.overview-card .overview-stats .stat-item.data-v-babc4371 {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+}
+.overview-card .overview-stats .stat-item .stat-icon.data-v-babc4371 {
+  font-size: 32rpx;
+}
+.overview-card .overview-stats .stat-item .stat-text.data-v-babc4371 {
+  font-size: 26rpx;
+  opacity: 0.9;
+}
+.account-list .account-item.data-v-babc4371 {
+  background-color: #FFFFFF;
+  border-radius: 12rpx;
+  padding: 24rpx;
+  margin-bottom: 20rpx;
+}
+.account-list .account-header.data-v-babc4371 {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20rpx;
+}
+.account-list .account-header .account-icon-wrapper.data-v-babc4371 {
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 50%;
+  background-color: #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20rpx;
+}
+.account-list .account-header .account-icon-wrapper .account-icon.data-v-babc4371 {
+  font-size: 40rpx;
+}
+.account-list .account-header .account-info.data-v-babc4371 {
+  flex: 1;
+}
+.account-list .account-header .account-info .account-name.data-v-babc4371 {
+  display: block;
+  color: #1e293b;
+  font-size: 32rpx;
+  font-weight: 600;
+  margin-bottom: 8rpx;
+}
+.account-list .account-header .account-info .account-balance.data-v-babc4371 {
+  display: block;
+  color: #06B6D4;
+  font-size: 36rpx;
+  font-weight: 700;
+}
+.account-list .account-footer.data-v-babc4371 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20rpx;
+  border-top: 1rpx solid #f1f5f9;
+}
+.account-list .account-footer .account-time.data-v-babc4371 {
+  color: #64748B;
+  font-size: 24rpx;
+}
+.account-list .account-footer .account-actions.data-v-babc4371 {
+  display: flex;
+  gap: 20rpx;
+}
+.account-list .account-footer .account-actions .btn-edit.data-v-babc4371 {
+  color: #06B6D4;
+  font-size: 26rpx;
+}
+.account-list .account-footer .account-actions .btn-delete.data-v-babc4371 {
+  color: #EF4444;
+  font-size: 26rpx;
+}
+.empty-state.data-v-babc4371 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 100rpx 0;
+}
+.empty-state .empty-icon.data-v-babc4371 {
+  font-size: 100rpx;
+  margin-bottom: 20rpx;
+}
+.empty-state .empty-text.data-v-babc4371 {
+  color: #94A3B8;
+  font-size: 28rpx;
+  margin-bottom: 32rpx;
+}
+.empty-state .btn-create.data-v-babc4371 {
+  background-color: #06B6D4;
+  color: #FFFFFF;
+  padding: 20rpx 60rpx;
+  border-radius: 8rpx;
+  font-size: 28rpx;
+}
+.add-button.data-v-babc4371 {
+  position: fixed;
+  right: 40rpx;
+  bottom: 140rpx;
+  width: 100rpx;
+  height: 100rpx;
+  border-radius: 50%;
+  background-color: #06B6D4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8rpx 24rpx rgba(6, 182, 212, 0.4);
+}
+.add-button .add-icon.data-v-babc4371 {
+  color: #FFFFFF;
+  font-size: 60rpx;
+  font-weight: 300;
+}

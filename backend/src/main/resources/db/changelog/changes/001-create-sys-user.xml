@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <changeSet id="001-1" author="aiblog">
+        <comment>创建用户表 sys_user（登录功能）</comment>
+        <createTable tableName="sys_user">
+            <column name="id" type="BIGINT" autoIncrement="true">
+                <constraints primaryKey="true"/>
+            </column>
+            <column name="username" type="VARCHAR(64)">
+                <constraints nullable="false" uniqueConstraintName="uk_sys_user_username"/>
+            </column>
+            <column name="password" type="VARCHAR(256)">
+                <constraints nullable="false"/>
+            </column>
+            <column name="nickname" type="VARCHAR(64)"/>
+            <column name="avatar" type="VARCHAR(512)"/>
+            <column name="status" type="TINYINT" defaultValueNumeric="1"/>
+            <column name="create_time" type="DATETIME" defaultValueComputed="CURRENT_TIMESTAMP"/>
+            <column name="update_time" type="DATETIME" defaultValueComputed="CURRENT_TIMESTAMP"/>
+            <column name="deleted" type="TINYINT" defaultValueNumeric="0"/>
+        </createTable>
+    </changeSet>
+</databaseChangeLog>

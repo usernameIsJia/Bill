@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <!-- 账单表 -->
+    <changeSet id="002-create-bill-table" author="aiblog">
+        <createTable tableName="bill">
+            <column name="id" type="BIGINT" autoIncrement="true">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="user_id" type="BIGINT">
+                <constraints nullable="false"/>
+            </column>
+            <column name="type" type="TINYINT">
+                <constraints nullable="false"/>
+            </column>
+            <column name="source" type="VARCHAR(50)"/>
+            <column name="source_custom" type="VARCHAR(100)"/>
+            <column name="amount" type="DECIMAL(10,2)">
+                <constraints nullable="false"/>
+            </column>
+            <column name="remark" type="VARCHAR(500)"/>
+            <column name="create_time" type="DATETIME">
+                <constraints nullable="false"/>
+            </column>
+            <column name="update_time" type="DATETIME"/>
+            <column name="deleted" type="TINYINT" defaultValue="0"/>
+        </createTable>
+
+<!--        <addComment tableName="bill" value="账单表"/>-->
+<!--        <addComment columnTableName="bill" columnName="user_id" value="用户 ID"/>-->
+<!--        <addComment columnTableName="bill" columnName="type" value="类型：1-支出，2-收入"/>-->
+<!--        <addComment columnTableName="bill" columnName="source" value="来源：微信、支付宝、其他"/>-->
+<!--        <addComment columnTableName="bill" columnName="source_custom" value="自定义来源（当 source 为其他时）"/>-->
+<!--        <addComment columnTableName="bill" columnName="amount" value="金额"/>-->
+<!--        <addComment columnTableName="bill" columnName="remark" value="备注"/>-->
+
+        <createIndex tableName="bill" indexName="idx_bill_user_id">
+            <column name="user_id"/>
+        </createIndex>
+        <createIndex tableName="bill" indexName="idx_bill_create_time">
+            <column name="create_time"/>
+        </createIndex>
+    </changeSet>
+
+    <!-- 账户表 -->
+    <changeSet id="003-create-account-table" author="aiblog">
+        <createTable tableName="account">
+            <column name="id" type="BIGINT" autoIncrement="true">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="user_id" type="BIGINT">
+                <constraints nullable="false"/>
+            </column>
+            <column name="type" type="VARCHAR(50)">
+                <constraints nullable="false"/>
+            </column>
+            <column name="balance" type="DECIMAL(10,2)" defaultValue="0.00">
+                <constraints nullable="false"/>
+            </column>
+            <column name="create_time" type="DATETIME">
+                <constraints nullable="false"/>
+            </column>
+            <column name="update_time" type="DATETIME"/>
+            <column name="deleted" type="TINYINT" defaultValue="0"/>
+        </createTable>
+
+<!--        <addComment tableName="account" value="账户表"/>-->
+<!--        <addComment columnTableName="account" columnName="user_id" value="用户 ID"/>-->
+<!--        <addComment columnTableName="account" columnName="type" value="账户类型：微信、支付宝"/>-->
+<!--        <addComment columnTableName="account" columnName="balance" value="账户余额"/>-->
+
+        <createIndex tableName="account" indexName="idx_account_user_id">
+            <column name="user_id"/>
+        </createIndex>
+        <addUniqueConstraint tableName="account" constraintName="uk_user_type" columnNames="user_id, type"/>
+    </changeSet>
+
+</databaseChangeLog>

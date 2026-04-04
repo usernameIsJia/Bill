@@ -1,0 +1,42 @@
+{
+  "pages": [
+    "pages/login/login",
+    "pages/index/index",
+    "pages/bill-list/bill-list",
+    "pages/bill-form/bill-form",
+    "pages/account-list/account-list",
+    "pages/account-form/account-form",
+    "pages/analysis/analysis"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "AI Blog",
+    "navigationBarBackgroundColor": "#F8FAFC",
+    "backgroundColor": "#F8FAFC"
+  },
+  "tabBar": {
+    "color": "#64748B",
+    "selectedColor": "#0EA5E9",
+    "borderStyle": "white",
+    "backgroundColor": "#FFFFFF",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/analysis/analysis",
+        "text": "分析"
+      },
+      {
+        "pagePath": "pages/bill-list/bill-list",
+        "text": "账单"
+      },
+      {
+        "pagePath": "pages/account-list/account-list",
+        "text": "账户"
+      }
+    ]
+  },
+  "usingComponents": {}
+}

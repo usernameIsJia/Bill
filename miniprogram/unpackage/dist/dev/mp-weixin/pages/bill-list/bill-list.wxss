@@ -1,0 +1,184 @@
+.container.data-v-9ae13bdf {
+  padding: 20rpx;
+  padding-bottom: 140rpx;
+  background-color: #F8FAFC;
+}
+.filter-card.data-v-9ae13bdf {
+  background-color: #FFFFFF;
+  border-radius: 12rpx;
+  padding: 24rpx;
+  margin-bottom: 20rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0, 0, 0, 0.05);
+}
+.filter-row.data-v-9ae13bdf {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20rpx;
+}
+.filter-row .filter-label.data-v-9ae13bdf {
+  color: #94A3B8;
+  font-size: 28rpx;
+}
+.filter-row .picker-value.data-v-9ae13bdf {
+  color: #1e293b;
+  font-size: 28rpx;
+  padding: 12rpx 24rpx;
+  background-color: #f1f5f9;
+  border-radius: 8rpx;
+}
+.filter-row .date-picker.data-v-9ae13bdf {
+  flex: 1;
+  text-align: center;
+}
+.filter-row .date-separator.data-v-9ae13bdf {
+  color: #94A3B8;
+  font-size: 28rpx;
+  margin: 0 10rpx;
+}
+.filter-actions.data-v-9ae13bdf {
+  display: flex;
+  gap: 20rpx;
+}
+.filter-actions .btn-filter.data-v-9ae13bdf {
+  flex: 1;
+  height: 72rpx;
+  line-height: 72rpx;
+  font-size: 28rpx;
+  border-radius: 8rpx;
+  background-color: #f1f5f9;
+  color: #64748B;
+}
+.filter-actions .btn-primary.data-v-9ae13bdf {
+  background-color: #06B6D4;
+  color: #FFFFFF;
+}
+.bill-scroll.data-v-9ae13bdf {
+  height: calc(100vh - 300rpx);
+}
+.loading-text.data-v-9ae13bdf {
+  text-align: center;
+  color: #94A3B8;
+  padding: 40rpx;
+}
+.empty-state.data-v-9ae13bdf {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 100rpx 0;
+}
+.empty-state .empty-icon.data-v-9ae13bdf {
+  font-size: 100rpx;
+  margin-bottom: 20rpx;
+}
+.empty-state .empty-text.data-v-9ae13bdf {
+  color: #94A3B8;
+  font-size: 28rpx;
+}
+.bill-list .bill-item.data-v-9ae13bdf {
+  background-color: #FFFFFF;
+  border-radius: 12rpx;
+  padding: 24rpx;
+  margin-bottom: 20rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0, 0, 0, 0.05);
+}
+.bill-list .bill-header.data-v-9ae13bdf {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8rpx;
+}
+.bill-list .bill-header .bill-source.data-v-9ae13bdf {
+  color: #1e293b;
+  font-size: 30rpx;
+  font-weight: 600;
+}
+.bill-list .bill-header .bill-type.data-v-9ae13bdf {
+  font-size: 24rpx;
+  padding: 6rpx 16rpx;
+  border-radius: 6rpx;
+}
+.bill-list .bill-header .bill-type.bill-expense.data-v-9ae13bdf {
+  background-color: rgba(239, 68, 68, 0.15);
+  color: #EF4444;
+}
+.bill-list .bill-header .bill-type.bill-income.data-v-9ae13bdf {
+  background-color: rgba(16, 185, 129, 0.15);
+  color: #10B981;
+}
+.bill-list .bill-account.data-v-9ae13bdf {
+  display: inline-flex;
+  align-items: center;
+  gap: 6rpx;
+  padding: 6rpx 12rpx;
+  background-color: #f1f5f9;
+  border-radius: 6rpx;
+  margin-bottom: 12rpx;
+}
+.bill-list .bill-account .account-icon.data-v-9ae13bdf {
+  font-size: 24rpx;
+}
+.bill-list .bill-account .account-name.data-v-9ae13bdf {
+  color: #64748B;
+  font-size: 24rpx;
+}
+.bill-list .bill-body.data-v-9ae13bdf {
+  margin-bottom: 16rpx;
+}
+.bill-list .bill-body .bill-amount.data-v-9ae13bdf {
+  display: block;
+  font-size: 36rpx;
+  font-weight: 700;
+  margin-bottom: 8rpx;
+}
+.bill-list .bill-body .bill-remark.data-v-9ae13bdf {
+  display: block;
+  color: #94A3B8;
+  font-size: 26rpx;
+}
+.bill-list .bill-footer.data-v-9ae13bdf {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.bill-list .bill-footer .bill-time.data-v-9ae13bdf {
+  color: #64748B;
+  font-size: 24rpx;
+}
+.bill-list .bill-footer .bill-actions.data-v-9ae13bdf {
+  display: flex;
+  gap: 20rpx;
+}
+.bill-list .bill-footer .bill-actions .btn-edit.data-v-9ae13bdf {
+  color: #06B6D4;
+  font-size: 26rpx;
+}
+.bill-list .bill-footer .bill-actions .btn-delete.data-v-9ae13bdf {
+  color: #EF4444;
+  font-size: 26rpx;
+}
+.load-more-text.data-v-9ae13bdf {
+  text-align: center;
+  color: #94A3B8;
+  padding: 30rpx;
+  font-size: 26rpx;
+}
+.add-button.data-v-9ae13bdf {
+  position: fixed;
+  right: 40rpx;
+  bottom: 140rpx;
+  width: 100rpx;
+  height: 100rpx;
+  border-radius: 50%;
+  background-color: #06B6D4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8rpx 24rpx rgba(6, 182, 212, 0.4);
+}
+.add-button .add-icon.data-v-9ae13bdf {
+  color: #FFFFFF;
+  font-size: 60rpx;
+  font-weight: 300;
+}

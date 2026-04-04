@@ -1,0 +1,16 @@
+{
+  "name": "aiblog-miniprogram",
+  "version": "1.0.0",
+  "description": "AI Blog 小程序",
+  "main": "main.js",
+  "scripts": {
+    "dev": "uni -p mp-weixin",
+    "build": "uni build -p mp-weixin"
+  },
+  "keywords": [
+    "uniapp",
+    "miniprogram"
+  ],
+  "author": "",
+  "license": "MIT"
+}
