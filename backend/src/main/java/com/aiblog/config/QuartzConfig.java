@@ -4,14 +4,26 @@ import com.aiblog.job.DailyExpenseStatsJob;
 import com.aiblog.job.MonthlyExpenseStatsJob;
 import com.aiblog.job.WeeklyExpenseStatsJob;
 import org.quartz.*;
+import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
+
+import java.util.concurrent.Executor;
 
 /**
  * Quartz 定时任务配置
  */
 @Configuration
 public class QuartzConfig {
+
+    /**
+     * 注入定时任务线程池
+     */
+    private final Executor scheduledExecutor;
+
+    public QuartzConfig(@Qualifier("scheduledExecutor") Executor scheduledExecutor) {
+        this.scheduledExecutor = scheduledExecutor;
+    }
 
     /**
      * 每日支出统计任务触发器
